@@ -1,0 +1,2 @@
+# Librairie pour utiliser les cameras
+opencv-python
